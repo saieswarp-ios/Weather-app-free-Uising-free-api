@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="weatherbg" translatesAutoresizingMaskIntoConstraints="NO" id="CTb-pU-mAC">
+                                <rect key="frame" x="0.0" y="-97" width="393" height="1008"/>
+                            </imageView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" animating="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="zLI-2r-Xou">
+                                <rect key="frame" x="180" y="379" width="33" height="37"/>
+                                <color key="color" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </activityIndicatorView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Weather App" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nbk-9C-83C">
+                                <rect key="frame" x="96" y="289" width="201" height="40"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="33"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="CTb-pU-mAC" secondAttribute="bottom" id="8AW-3Z-oQy"/>
+                            <constraint firstItem="Nbk-9C-83C" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="96" id="8Pa-BU-9xl"/>
+                            <constraint firstItem="zLI-2r-Xou" firstAttribute="top" secondItem="Nbk-9C-83C" secondAttribute="bottom" constant="50" id="9tS-v8-baD"/>
+                            <constraint firstAttribute="trailing" secondItem="CTb-pU-mAC" secondAttribute="trailing" constant="-62" id="C8v-bk-FeT"/>
+                            <constraint firstItem="CTb-pU-mAC" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="FG2-1t-htx"/>
+                            <constraint firstAttribute="bottom" secondItem="CTb-pU-mAC" secondAttribute="bottom" constant="-59" id="NMD-9F-Kn5"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="zLI-2r-Xou" secondAttribute="trailing" constant="180" id="Q8E-D9-cvf"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Nbk-9C-83C" secondAttribute="trailing" constant="96" id="YxH-Vo-3VZ"/>
+                            <constraint firstItem="CTb-pU-mAC" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="-60" id="crb-0q-LOP"/>
+                            <constraint firstItem="Nbk-9C-83C" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="171" id="eUM-Sx-KpP"/>
+                            <constraint firstItem="CTb-pU-mAC" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="mN8-9h-Gv7"/>
+                            <constraint firstItem="CTb-pU-mAC" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="uhc-Uo-twT"/>
+                            <constraint firstItem="CTb-pU-mAC" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" constant="-97" id="vx1-fW-era"/>
+                            <constraint firstItem="zLI-2r-Xou" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="180" id="wXl-xt-ZjF"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="52.671755725190835" y="374.64788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="weatherbg" width="960" height="600"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
